@@ -1,0 +1,32 @@
+
+
+
+.strike-through {
+
+    text-decoration: line-through;
+    color: rgb(212, 32, 32)
+}
+h1 {
+    align-items: center;
+    padding: 10px;
+    margin: 5px 0;
+    background: #736d6e;
+    text-align: center;
+    border-radius:20px;
+}
+#todo-input {
+    text-align:center;
+    flex: 1;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    padding: 20px 150px;
+}
+#add-btn {
+    padding: 20px 50px;
+    background: #4CAF50;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
